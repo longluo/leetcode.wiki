@@ -1,4 +1,6 @@
-Array
+# Top-75-LeetCode-Questions-to-Save-Your-Time
+
+## Array
 
 - Two Sum - https://leetcode.com/problems/two-sum/
 - Best Time to Buy and Sell Stock - https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
@@ -13,7 +15,7 @@ Array
 
 ---
 
-Binary
+## Binary
 
 - Sum of Two Integers - https://leetcode.com/problems/sum-of-two-integers/
 - Number of 1 Bits - https://leetcode.com/problems/number-of-1-bits/
@@ -23,7 +25,7 @@ Binary
 
 ---
 
-Dynamic Programming
+## Dynamic Programming
 
 - Climbing Stairs - https://leetcode.com/problems/climbing-stairs/
 - Coin Change - https://leetcode.com/problems/coin-change/
@@ -39,7 +41,7 @@ Dynamic Programming
 
 ---
 
-Graph
+## Graph
 
 - Clone Graph - https://leetcode.com/problems/clone-graph/
 - Course Schedule - https://leetcode.com/problems/course-schedule/
@@ -52,7 +54,7 @@ Graph
 
 ---
 
-Interval
+## Interval
 
 - Insert Interval - https://leetcode.com/problems/insert-interval/
 - Merge Intervals - https://leetcode.com/problems/merge-intervals/
@@ -62,7 +64,7 @@ Interval
 
 ---
 
-Linked List
+## Linked List
 
 - Reverse a Linked List - https://leetcode.com/problems/reverse-linked-list/
 - Detect Cycle in a Linked List - https://leetcode.com/problems/linked-list-cycle/
@@ -73,7 +75,7 @@ Linked List
 
 ---
 
-Matrix
+## Matrix
 
 - Set Matrix Zeroes - https://leetcode.com/problems/set-matrix-zeroes/
 - Spiral Matrix - https://leetcode.com/problems/spiral-matrix/
@@ -82,7 +84,7 @@ Matrix
 
 ---
 
-String
+## String
 
 - Longest Substring Without Repeating Characters - https://leetcode.com/problems/longest-substring-without-repeating-characters/
 - Longest Repeating Character Replacement - https://leetcode.com/problems/longest-repeating-character-replacement/
@@ -97,7 +99,7 @@ String
 
 ---
 
-Tree
+## Tree
 
 - Maximum Depth of Binary Tree - https://leetcode.com/problems/maximum-depth-of-binary-tree/
 - Same Tree - https://leetcode.com/problems/same-tree/
@@ -116,8 +118,9 @@ Tree
 
 ---
 
-Heap
+## Heap
 
 - Merge K Sorted Lists - https://leetcode.com/problems/merge-k-sorted-lists/
 - Top K Frequent Elements - https://leetcode.com/problems/top-k-frequent-elements/
 - Find Median from Data Stream - https://leetcode.com/problems/find-median-from-data-stream/
+
