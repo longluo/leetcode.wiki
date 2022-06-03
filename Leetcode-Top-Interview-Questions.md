@@ -1,4 +1,3 @@
-# Leetcode Top Interview Questions
 
 
 | \# | Problems | Difficulty | Solution |
